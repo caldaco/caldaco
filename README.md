@@ -1,6 +1,6 @@
 # 👋 Hi there, I’m CJ!
 
-🎓 I’m a fourth-year student at the **University of Washington, Seattle**,  
+🎓 I’m a third-year student at the **University of Washington, Seattle**,  
  majoring in **Mathematics** and minoring in **Business**.  
 
 I’m passionate about **building intelligent systems**, **analyzing data**, and **solving real world problems** through technology. 
